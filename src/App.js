@@ -1,23 +1,22 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import TreeView from "./components/TreeView";
+import "./styles.css";
+
+const initialData = [
+  {
+    id: "1",
+    name: "Level A",
+    children: [],
+    isExpanded: false,
+    hasLoaded: false,
+  },
+];
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div style={{ padding: "20px" }}>
+      <h2>Tree View</h2>
+      <TreeView data={initialData} />
     </div>
   );
 }

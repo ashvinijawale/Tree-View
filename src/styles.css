@@ -1,0 +1,60 @@
+.tree-container {
+  padding: 24px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f9f7ff; 
+  min-height: 100vh;
+}
+
+.tree-node {
+  margin: 8px 0;
+}
+
+.node-content {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #ede9fe; 
+  padding: 8px 14px;
+  border-radius: 10px;
+  width: fit-content;
+  transition: all 0.2s ease;
+  border: 1px solid #ddd6fe;
+}
+
+.node-content:hover {
+  background: #ddd6fe; /* slightly darker on hover */
+  transform: translateX(3px);
+}
+
+.expand-icon {
+  cursor: pointer;
+  font-weight: bold;
+  color: #6d28d9; /* deep purple */
+}
+
+button {
+  border: none;
+  background: #c4b5fd; /* soft purple */
+  cursor: pointer;
+  font-size: 13px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background: #a78bfa;
+  color: white;
+}
+
+input {
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: 1px solid #c4b5fd;
+  outline: none;
+}
+
+input:focus {
+  border: 1px solid #7c3aed;
+  box-shadow: 0 0 4px rgba(124, 58, 237, 0.4);
+}
